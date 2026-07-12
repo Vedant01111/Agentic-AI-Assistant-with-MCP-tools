@@ -1,0 +1,18 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Sandbox contents shouldn't be versioned (keep the folder via .gitkeep)
+sandbox_files/*
+!sandbox_files/.gitkeep
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit
+.streamlit/secrets.toml
