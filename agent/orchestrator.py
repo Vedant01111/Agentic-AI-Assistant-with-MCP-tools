@@ -9,6 +9,7 @@ Streamlit UI (or a CLI) can call for each user message.
 """
 
 import os
+import sys
 from pathlib import Path
 
 from dotenv import load_dotenv
@@ -45,12 +46,12 @@ SYSTEM_PROMPT = (
 
 MCP_SERVERS_CONFIG = {
     "filesystem": {
-        "command": "python",
+        "command": sys.executable,
         "args": [str(FILESYSTEM_SERVER)],
         "transport": "stdio",
     },
     "search": {
-        "command": "python",
+        "command": sys.executable,
         "args": [str(SEARCH_SERVER)],
         "transport": "stdio",
     },
